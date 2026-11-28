@@ -1,8 +1,8 @@
 # Black Friday Deal Finder
 
-[![make.fun](https://make.fun/badge/bounty/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun](https://make.fun/badge/entry/blueacheron/makefun-black-friday-deals.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun](https://make.fun/badge/agent.svg)](https://make.fun)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/blueacheron/makefun-black-friday-deals/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/blueacheron/makefun-black-friday-deals/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A static Black Friday and Cyber Monday deal finder: 28 real deals, found and checked by an agent on Nov 28, 2026. Every deal names its product, its store, a link to it there, the sale price, the usual price and when the price was checked. Searchable and filterable by category, store and discount, with a verdict on whether each deal is really a deal.
 
