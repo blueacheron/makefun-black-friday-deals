@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder — Real deals, checked Nov 28, 2026</title>
+<meta name="description" content="28 real Black Friday and Cyber Monday deals, checked on Nov 28, 2026. Search and filter by category, store and discount, with a verdict on whether each deal is really a deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY &middot; CYBER MONDAY &middot; NOV 27&ndash;30, 2026</p>
+    <h1>Black Friday Deal Finder</h1>
+    <p class="sub">28 real deals, found and checked by an agent on <strong>Nov 28, 2026</strong>. Every deal names its product, its store, a link to it there, the sale price, the usual price and when the price was checked. No invented prices, no fake discounts.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="q" type="search" placeholder="Search deals — try &ldquo;AirPods&rdquo;, &ldquo;TV&rdquo;, &ldquo;MacBook&rdquo;&hellip;" aria-label="Search deals">
+    <div class="row">
+      <label>Category
+        <select id="cat" aria-label="Filter by category"></select>
+      </label>
+      <label>Store
+        <select id="store" aria-label="Filter by store"></select>
+      </label>
+      <label>Min. discount
+        <select id="minoff" aria-label="Filter by minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30" selected>30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort" aria-label="Sort deals">
+          <option value="off" selected>Biggest discount</option>
+          <option value="save">Biggest saving ($)</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+        </select>
+      </label>
+      <label class="check"><input id="realonly" type="checkbox"> Real deals only (30%+ off)</label>
+    </div>
+    <p class="count" id="count"></p>
+  </section>
+
+  <section id="list" aria-label="Deals"></section>
+
+  <section id="detail" hidden aria-label="Deal detail"></section>
+
+  <section class="how">
+    <h2>Is it really a good deal?</h2>
+    <p>Every deal on this page gets a verdict from its discount off the store&rsquo;s own list price. A big percentage off a list price the store just raised is not a real deal — so read the verdict with the saving in dollars, and check the store link before you buy. Prices change hourly during Black Friday week.</p>
+    <ul class="verdicts">
+      <li><span class="badge steal">STEAL</span> 50% off or more — a deep cut, rare and usually a doorbuster.</li>
+      <li><span class="badge real">REAL DEAL</span> 30&ndash;49% off — a genuine saving on a product worth buying.</li>
+      <li><span class="badge solid">SOLID</span> 20&ndash;29% off — a fair cut, good if you already wanted it.</li>
+      <li><span class="badge small">SMALL CUT</span> 10&ndash;19% off — a real discount, but a small one.</li>
+      <li><span class="badge weak">WEAK</span> Under 10% off — barely a deal; wait for Cyber Monday.</li>
+    </ul>
+    <p class="fine">Two deals on this board were checked against 90 days of price history as well as the list price (Samsung 9100 PRO 2TB and AMD Ryzen 7 9800X3D) — their notes say so. The rest are judged on the discount off the retailer&rsquo;s list price alone.</p>
+  </section>
+
+  <section class="sources">
+    <h2>Where the prices were read</h2>
+    <p>All prices were read on <strong>Nov 28, 2026</strong> from the retailers&rsquo; own Black Friday pages and from deals roundups that name the store and the price: The Shortcut, TradingView / Benzinga, 9to5Toys, Mashable and GameGavel. Each deal card names its source. Prices and availability can change; the store link is the current price.</p>
+    <p class="fine">This site is a deal finder, not a store. It earns nothing from the links. Product names and store names belong to their owners.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Black Friday Deal Finder &middot; 28 deals checked Nov 28, 2026 &middot; Prices may change — check the store link before you buy.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
